@@ -4,7 +4,7 @@
  */
 
 // 1. Constants
-const TAX_RATE = 0.05; // 18% GST revised
+const TAX_RATE = 0.15; // 18% GST revised
 
 // 2. Main Calculation Function
 function calculateNetTotal() {
